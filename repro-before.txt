@@ -1,0 +1,27 @@
+[build A] building in /mnt/data/task2_work/torodo-devops-task-2/repo/.repro-tmp/a/kathavan-api
+[build A] TZ=UTC PYTHONHASHSEED=11
+[build A]   built dist/kathavan-api-2.15.0.tar.gz
+[build A]   sha256 bdb4645149a7bbae51c40eb78bb071b79039ddf85f60131aabc6b09fbefa2625
+[build B] building in /mnt/data/task2_work/torodo-devops-task-2/repo/.repro-tmp/second-machine/checkouts/2026/kathavan-api
+[build B] TZ=Asia/Kolkata PYTHONHASHSEED=4242
+[build B]   built dist/kathavan-api-2.15.0.tar.gz
+[build B]   sha256 b4839e2a559e2d9e371d64f7db3d95d34c63c7177eff9155704485588faf57c7
+
+A sha256 bdb4645149a7bbae51c40eb78bb071b79039ddf85f60131aabc6b09fbefa2625  kathavan-api-2.15.0.tar.gz
+B sha256 b4839e2a559e2d9e371d64f7db3d95d34c63c7177eff9155704485588faf57c7  kathavan-api-2.15.0.tar.gz
+
+RESULT: DIFFERENT
+  - gzip header mtime: 1798399480 (2026-12-27 19:24:40 UTC) vs 1798399484 (2026-12-27 19:24:44 UTC)
+  - member order differs: position 1 is kathavan-api-2.15.0/src/kathavan_api/__main__.py in A but kathavan-api-2.15.0/build.py in B
+  - mode differs in 25 of 38 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__main__.py: '0o644' vs '0o664'
+  - mtime differs in 38 of 38 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__main__.py: 2026-12-27 19:22:31 UTC vs 2026-12-27 22:24:56 UTC (fractional seconds are also stored in PAX 'mtime' records)
+  - size differs in 7 of 38 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__pycache__/__main__.cpython-313.pyc: 1179 vs 1207
+  - content differs in 8 of 38 common members:
+    kathavan-api-2.15.0/BUILD-INFO.json: JSON keys with different values: build_id, built_at, source_root
+    kathavan-api-2.15.0/MANIFEST.json: JSON keys with different values: files
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/__init__.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/__main__.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/app.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/catalogue.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/config.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/i18n.cpython-313.pyc: binary content differs

@@ -1,0 +1,16 @@
+test_bad_page (test_app.AppTests.test_bad_page) ... ok
+test_catalogue_paging (test_app.AppTests.test_catalogue_paging) ... ok
+test_health (test_app.AppTests.test_health) ... ok
+test_home_page_renders (test_app.AppTests.test_home_page_renders) ... ok
+test_search_by_language (test_app.AppTests.test_search_by_language) ... ok
+test_series_has_stream_base (test_app.AppTests.test_series_has_stream_base) ... ok
+test_static_cannot_escape (test_app.AppTests.test_static_cannot_escape) ... ok
+test_static_icon (test_app.AppTests.test_static_icon) ... ok
+test_archive_contains_only_release_files (test_build.ReproducibleBuildTests.test_archive_contains_only_release_files) ... ok
+test_manifest_paths_and_hashes_match_members (test_build.ReproducibleBuildTests.test_manifest_paths_and_hashes_match_members) ... ok
+test_two_clean_folders_have_same_sha256 (test_build.ReproducibleBuildTests.test_two_clean_folders_have_same_sha256) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.251s
+
+OK

@@ -1,0 +1,28 @@
+file        dist/kathavan-api-2.15.0.tar.gz
+size        8268 bytes
+sha256      e580a9f1601ef89ba5330c675f280c225efe3bce9eb635da32e2fa042f9a5658
+tar sha256  f67fac727e2a10869ea11a0f8f8bae16fdd60bc01e6b38eb1490b25b1ced2b65   (uncompressed tar stream)
+gzip header mtime=1796860800 (2026-12-10 00:00:00 UTC) filename=None os=255
+members     20
+
+mode      uid/gid   uname/gname      mtime (UTC)                size  sha256        name
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC      83  b7767c22450c  kathavan-api-2.15.0/BUILD-INFO.json
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC    1973  681e2bed74b7  kathavan-api-2.15.0/MANIFEST.json
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC       7  c90c30582907  kathavan-api-2.15.0/VERSION
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     674  1e4ff872edfe  kathavan-api-2.15.0/kathavan_api/__init__.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     523  2c5bd09b73a6  kathavan-api-2.15.0/kathavan_api/__main__.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC    3859  88023cbf5cfe  kathavan-api-2.15.0/kathavan_api/app.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC    1468  881b34fdb04d  kathavan-api-2.15.0/kathavan_api/catalogue.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC    1353  e25b5e3202d2  kathavan-api-2.15.0/kathavan_api/config.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC   14031  a2d5951bcd25  kathavan-api-2.15.0/kathavan_api/data/catalogue-seed.json
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     551  dc85e71096b3  kathavan-api-2.15.0/kathavan_api/i18n.py
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     217  98c20572081b  kathavan-api-2.15.0/kathavan_api/locale/en.json
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     336  1d164a2173c8  kathavan-api-2.15.0/kathavan_api/locale/hi.json
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     320  095dc364ffa6  kathavan-api-2.15.0/kathavan_api/static/icons/logo.png
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     109  311a9249f82f  kathavan-api-2.15.0/kathavan_api/static/icons/pause.png
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     165  43908426e707  kathavan-api-2.15.0/kathavan_api/static/icons/play.png
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     694  2288453faee8  kathavan-api-2.15.0/kathavan_api/static/player.css
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     347  552276e27f64  kathavan-api-2.15.0/kathavan_api/static/player.js
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     285  569a86c3669b  kathavan-api-2.15.0/kathavan_api/templates/error.html
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     840  a5d7feb376d3  kathavan-api-2.15.0/kathavan_api/templates/index.html
+0o644     0/0       -/-              2026-12-10 00:00:00 UTC     277  5ffae9d9a0e1  kathavan-api-2.15.0/kathavan_api/templates/series.html
